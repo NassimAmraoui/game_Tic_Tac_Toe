@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./images/tic-tac-toe.png">
+    <link rel="manifest" href="manifest.json">
+    <title>Tic Tac Toe</title>
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="screen first-screen active" >
+           <h1 class="titre">Tic Tac Toe</h1>
+           <div class="menu">
+                <button class="start-btn">Start</button>
+                <button class="setting-btn">setting</button>
+               
+           </div>
+           
+           <h4>Develop by Nassim</h4>
+        </div>
+        <div class="screen second-screen ">
+            <button class="backBtnSec" style="border-radius: 18px;border: none;position: absolute;left:5%;top: 5%;padding: 0.5rem;background-color: transparent;">
+                <img src="./images/arrow.png" alt="backAirro" style="width: 30px;">
+            </button>
+            <h1>Player : <span class="player">O</span></h1>
+
+            <div class="containerBtn">
+                <button class="btn" data-row ="0" data-col ="0" ></button>
+                <button class="btn" data-row ="0" data-col ="1"></button>
+                <button class="btn" data-row ="0" data-col ="2"></button>
+                <button class="btn" data-row ="1" data-col ="0"></button>
+                <button class="btn" data-row ="1" data-col ="1"></button>
+                <button class="btn" data-row ="1" data-col ="2"></button>
+                <button class="btn" data-row ="2" data-col ="0"></button>
+                <button class="btn" data-row ="2" data-col ="1"></button>
+                <button class="btn" data-row ="2" data-col ="2"></button>
+            </div>
+
+        </div>
+        <div class="screen setting-screen  ">
+            <button class="backBtn" style="border-radius: 18px;border: none;position: absolute;left:2%;top: 2%;padding: 0.5rem;">
+                <img src="./images/arrow.png" alt="backAirro" style="width: 30px;">
+            </button>
+            <fieldset>
+            <label for="bg-game">Background Color</label>
+            <input id="bg-game" type="color" >
+            </fieldset>
+            <fieldset>
+                <img id="check1" src="./images/check.png" alt="check mark">
+                <label for="player-inp1">Player 1 : Choose a icon Player</label>
+                <input id="player-inp1" type="file" accept="image/png ,image/x-icon">
+                
+            </fieldset>
+            <fieldset>
+                <img id="check2" src="./images/check.png" alt="check mark" >
+                <label for="player-inp2">Player 2 : Choose a icon Player</label>
+                <input id="player-inp2" type="file" accept="image/png ,image/x-icon" >
+            </fieldset>
+            <button class="resetBtn">
+                Reset
+            </button>
+            
+        </div>
+        <div class="screen threed-screen  ">
+            <h1 ><span class="NULL">The winner is : </span><span class="win"></span></h1>
+            <button class="restart-btn">Restart</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+   
+    
+</body>
+</html>
